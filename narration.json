@@ -1,0 +1,87 @@
+[
+  {
+    "file": "narr_03.mp3",
+    "clip": 2,
+    "offset": 6.0
+  },
+  {
+    "file": "narr_04.mp3",
+    "clip": 3,
+    "offset": 7.5
+  },
+  {
+    "file": "narr_05.mp3",
+    "clip": 4,
+    "offset": 7.0
+  },
+  {
+    "file": "narr_06.mp3",
+    "clip": 5,
+    "offset": 6.5
+  },
+  {
+    "file": "narr_07.mp3",
+    "clip": 6,
+    "offset": 6.0
+  },
+  {
+    "file": "narr_08.mp3",
+    "clip": 7,
+    "offset": 0.5
+  },
+  {
+    "file": "narr_09.mp3",
+    "clip": 8,
+    "offset": 8.0
+  },
+  {
+    "file": "narr_11.mp3",
+    "clip": 10,
+    "offset": 7.5
+  },
+  {
+    "file": "narr_B1.mp3",
+    "clip": 11,
+    "offset": 0.3
+  },
+  {
+    "file": "narr_B2.mp3",
+    "clip": 12,
+    "offset": 0.3
+  },
+  {
+    "file": "narr_B3.mp3",
+    "clip": 13,
+    "offset": 0.3
+  },
+  {
+    "file": "narr_B4.mp3",
+    "clip": 14,
+    "offset": 0.3
+  },
+  {
+    "file": "narr_B5.mp3",
+    "clip": 15,
+    "offset": 7.0
+  },
+  {
+    "file": "narr_B6.mp3",
+    "clip": 16,
+    "offset": 7.0
+  },
+  {
+    "file": "narr_B7.mp3",
+    "clip": 17,
+    "offset": 7.0
+  },
+  {
+    "file": "narr_B8.mp3",
+    "clip": 18,
+    "offset": 4.8
+  },
+  {
+    "file": "narr_10.mp3",
+    "clip": 19,
+    "offset": 8.0
+  }
+]
